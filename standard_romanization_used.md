@@ -140,7 +140,7 @@
 
 | Symbol | Examples | Meaning |
 | :--- | :--- | :--- |
-| y | biArεnnâ | gusts of wind |
+| y | biyArεnnâ | gusts of wind |
 | L | bLA/taRæLi | derogatory word for unmarried women/bullshit |
 | Lh | KÀLhi/kàLhâ ra mundh | panic/source of all problems | 
 | R | haRænd/chÀR | foul odor/close the door |

@@ -24,4 +24,5 @@
 | | f. |  khau~ | khalau~ | khuau~ | --- | --- | --- |
 | | pl. | khA~n | khalAn | khuAn | --- | --- | --- |
 
-picce khAε deffered future imperative 
+picce khAε deffered future imperative
+halle tai niae khaura es thau abhi tak nahi khaya gya ha isse 
