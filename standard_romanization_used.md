@@ -59,19 +59,17 @@
 | ε~ | mhε~ | buffalow|
 | iu~ | piu~Lâ | yellow |
 
-#### Every vowel can get a pitch stress if historic 'h' have been removed from middle of a word e.g. sanskrit *bAhir:* got turned into *bÀr:* which is different from *bAr:* day of the week.
-
 ## CONSONANT CHART
 
 ### 1. The Plosives & Affricates
 
-| Place of Articulation | Unvoiced Unaspirated | Unvoiced Aspirated | Voiced Unaspirated | Voiced Aspirated |
-| :--- | :---: | :---: | :---: | :---: |
-| **Velar** | k | $k^h$ | g | $g^h$ |
-| **Palatalo-alveolar** | c | $c^h$ | j | $j^h$ |
-| **Retroflex** | T | $T^h$ | D | $D^h$ |
-| **Dental / Alveolar** | t | $t^h$ | d | $d^h$ |
-| **Bilabial** | p | $p^h$ | b | $b^h$ |
+| Place of Articulation | Unvoiced Unaspirated | unvoiced breathy | Unvoiced Aspirated | Voiced Unaspirated | Voiced Aspirated |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Velar** | k | k(h) | kh | g | gh |
+| **Palatalo-alveolar** | c | c(h) | ch | j | jh |
+| **Retroflex** | T | T(h) | Th | D | Dh |
+| **Dental / Alveolar** | t | t(h) | th | d | dh |
+| **Bilabial** | p | p(h) | ph | b | bh |
 
 ### 2. The Nasals & Fricatives
 
@@ -98,6 +96,7 @@
 | Symbol | Examples | Meaning |
 | :--- | :--- | :--- |
 | k | kâm: | work |
+| k(h) | k(h)ANi | story |
 | kh | khurk | itch |
 | g | gachUrâ | went |
 | gh | ghA | injury |
@@ -107,14 +106,17 @@
 | j | jâng: | leg |
 | jh | jhuDDu | popcorn maker |
 | T | TArε | separate |
+| T(h) | ghəT(h)a | make it less | 
 | Th | Thokk | Hit |
 | D | draD | throw |
 | Dh | DhErâ | lopsided |
 | t | tacUrâ | heated |
+| t(h) | t(h)iũa | thirtieth |
 | th | brEpth | Thursday |
 | d | drakkaL | cow feed |
 | dh | dhU~r | fog |
 | p | pakhlâ | stranger |
+| p(h) | p(h)AR | mountain |
 | ph | phaphrU | wild buckwheat leaves |
 | b | blAR/blARi | cat(male/female) |
 | bh | bhU~Nâ | happen |
@@ -130,7 +132,7 @@
 | n | næ̀r: | canal |
 | nh | nhærùrâ | turned dark |
 | s | sOt | sweep |
-| $s^h$ | $s^haLaebâ$ | moisture in walls in monsoon (sIlan) |
+| sʰ | sʰaLaebâ | moisture in walls in monsoon (sIlan) |
 | m | muRk: | head |
 | mh | mhæ̀~ | buffalo |
 | h | hAR | month of âshAR |
@@ -141,6 +143,7 @@
 | Symbol | Examples | Meaning |
 | :--- | :--- | :--- |
 | y | biyArεnnâ | gusts of wind |
+| yh | í~yhæ | hindiː æse hi | 
 | L | bLA/taRæLi | derogatory word for unmarried women/bullshit |
 | Lh | KÀLhi/kàLhâ ra mundh | panic/source of all problems | 
 | R | haRænd/chÀR | foul odor/close the door |

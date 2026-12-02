@@ -20,9 +20,9 @@
 
 | Tense / Aspect | Gender / Number | Active | Active Caus. 1 | Active Caus. 2 | Passive | Passive Caus. 1 | Passive Caus. 2 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Simple Past** | M.Sg. | khau | khalau | khuau | kheu | khaleu | khulεu |
+| **Simple Past/participal opative** | M.Sg. | khau | khalau | khuau | kheu | khaleu | khulεu |
 | | F. | khAi | khalAi | khuAi | khεi | khalεi | khulεi |
-| | M.Pl. | khâε | khalAæ | khuAε | khæ̀ | khalæ̀ | khuæ̀ |
+| | M.Pl. | khâε | khalAæ | khuAε | khɛiæ | khalɛiæ | khuɛiæ |
 | **Present Perfect** | M.Sg. | khaura | khalaura | khuaura | khεura | khalεura | khuεura |
 | | F. | khauri | khalauri | khuauri | khεuri | khalεuri | khuεuri |
 | | M.Pl. | khauræ | khalauræ | khuauræ | khεuræ | khalεuræ | khuεuræ |
@@ -32,12 +32,28 @@
 | **Gerundive / Prospective** | M.Sg. | khANa | khalANa | khuANa | khεiNa | khalεiNa | khuεiNa |
 | | F. | khANi | khalANi | khulANi | khεiNi | khalaiNi | khulaεiNi |
 | | M.Pl. | khAnæ | khalANε | khulANε | khεiNæ | khalaiNæ | khulaiNæ |
-| **Definite Future** | M.Sg. | khalla | khalalla | khualla | khεilla | khalεilla | khuεilla |
+| **General/Modal Future** | M.Sg. | khalla | khalalla | khualla | khεilla | khalεilla | khuεilla |
 | | F. | khalli | khalalli | khualli | khεilli | khalεilli | khuεilli |
 | | M.Pl. | khallæ | khalallæ | khuallæ | khεillæ | khalεillæ | khuεillæ |
 
-roTTi khAn asæ may be eat foodǃ
+* NOTE: general modal future is definite, polar question and prediction(maybe) if its spoken with rising intonation it is a question "will ... eat?", it can't take any question word at end like kɛ?.
+
+khanda ha
+khanda thu
+khana lagura
+khaneo ha
+khAi leu 
+khAi rakkhu
+khana renda
+khANa canda
+khAi lella 
+
 khaːɳèra dhiaːn dɛː focus towards eating
 khandɛ-khandɛ dhæːɽi muki gaːɳiː the entire day will get over while youre eating
 roTTi khauriæ jANː think of the food as almost eaten
+kich khanda-dhanda naiæ tu? dont you eat anythign 
+roTTi khAn asæ may be eat foodǃ
 phulkæ khaiæ? 
+tu khau brAggæ 
+tera nak khau blARæ 
+tusæ khæ brAggæ aj
