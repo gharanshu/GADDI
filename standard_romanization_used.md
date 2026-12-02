@@ -116,7 +116,7 @@
 | d | drakkaL | cow feed |
 | dh | dhU~r | fog |
 | p | pakhlâ | stranger |
-| p(h) | p(h)AR | mountain |
+| p(h) | p(h)iura | gring past form |
 | ph | phaphrU | wild buckwheat leaves |
 | b | blAR/blARi | cat(male/female) |
 | bh | bhU~Nâ | happen |
