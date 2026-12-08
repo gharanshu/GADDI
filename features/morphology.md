@@ -21,3 +21,6 @@
 | saheli | sʰElli | female frined |
  
 * eg. es sʰAbbæ na khãndâ bArâː with how things are going we won't be able to afford it or maintain it
+
+### dú milk verb dudə(milk) dhūra(has milked) dunha (to be milked)
+### pí(grind) pÌnh(ground flour) p(h)iura(grind past form) pínha(to be ground)

@@ -10,7 +10,6 @@
 | **Active Subjunctive** | 1st Sg. *(I)* | khau~ | khalau~ | khuau~ |
 | | 2nd/3rd Sg. *(you/he/she)* | khA | khalA | khuA |
 | | 1st/2nd/3rd Pl. *(We,you(Formal),they)* | khA~n | khalAn | khuAn |
-
 | **Passive Potential** | 3rd Sg. *(All Genders)* | khaia | khalɛia | khuɛia |
 | | 3rd Pl. *(All Genders)* | khain | khalaɛn | khuɛin |
 

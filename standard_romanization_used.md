@@ -106,7 +106,7 @@
 | j | jâng: | leg |
 | jh | jhuDDu | popcorn maker |
 | T | TArε | separate |
-| T(h) | ghəT(h)a | make it less | 
+| T(h) | ghəT(h)A | make it less | 
 | Th | Thokk | Hit |
 | D | draD | throw |
 | Dh | DhErâ | lopsided |
