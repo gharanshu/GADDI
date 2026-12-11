@@ -1,63 +1,62 @@
 # ROMANISATION
 
-#### This is the romanization standard I am using all throughtout this documentation project of ***GADDI*** language. 
+#### This is the romanization standard I am using all throughout this documentation project of ***GADDI*** language. 
 
 1. **CAPITALS** are used for Retroflex Consonants or long vowels
-2. **~** symbol is used to show nasalization that is not implied
-3. **:** is used for short shwa sound at the end of words
-4. guide for e's e kæhNε 
+2. **:** is used for short shwa sound at the end of words
 
 ## Vowels
 
-|Symbol | Examples | Meaning | Apporximate IPA |
+|Symbol | Examples | Meaning | Approximate IPA |
 | :--- | :--- | :--- | :--- |
-| a | baDh: | chop | &#601; | 
-| â | gâ | go | &#593; |
-| i | khij: | tiredness | &#618; | 
-| u | hunnâ | glutton | u |
+| ə | bəDh: | chop | &#601; | 
+| a | ga | go | &#593; |
+| i | khij | tiredness | &#618; | 
+| u | hunna | glutton | u |
 | e | e | this | e |
 | ε | hεr | hair | &#603; |
-| æ | nhærâ | darkness | ε: |
-| o | obrâ | lowermost floor of a house where animals are kept | o |
+| æ | nhæra | darkness | æ: |
+| o | obra | lowermost floor of a house where animals are kept | o |
 | A | bAr | day of the week | &#593;: |
 | I | hIt | cold | i: |
-| U | HUrâ | strong | u: |
-| E | hEr | see | e: |
-| O | hOr | more | ɔ: |
+| U | hUra | strong | u: |
+| E | HEr | see | e: |
+| O | HOr | more | ɔ: |
 
-## Dipthongs
+## Diphthongs
 |Symbol | Examples | Meaning |
 | :--- | :--- | :--- |
-| ae | ae | come |
-| ai| aiyA | Come(formal) |
+| əe | əe | come |
+| əi| əiya | Come(formal) |
 | Ai | khAi | eat(formal or plural) |
 | oi | balToi | a big brass vessel to make dhAm in |
 | OI | chOI | wood gathering ceremony before marriage |
-| au | haurâ | father-in-law |
-| ao | pao | pausha |
-| εi | hεìl | Porcupine |
+| əu | həura | father-in-law |
+| əo | pəo | pausha |
+| ὲi | hὲil | Porcupine |
+| iu | hiu | did it snow? |
 | uA | guAR | cowshed |
 | ui | bhui | happen |
-| εI | bhεI | married |
+| uĩ | bhuĩA | down |
+| εi | bhεi | married |
 | εo | sεo | apple |
-| auâ | pauâ | alchohol |
-| Aiâ | pAiâ | 1/4th | 
+| əua | pəua | alcohol |
+| Aia | pAia | 1/4th | 
 | εoao | sεoao | to the apple |
 
 ## Nasals
 |Symbol | Examples | Meaning |
 | :--- | :--- | :--- |
-| A~ | dA~d | bull |
-| u~ | hiu~ | snow |
-| U~ | dhU~r | fog |
-| âu~ | âu~ | I |
-| iU~ | hiUd~ | winter |
-| uA~ | suA~r | monday |
-| Ei~ | hEi~ | beans |
-| ui~ | bhui~yâ | on the ground |
-| EI~ | hEI~ | onomaetopiea for slap |
-| ε~ | mhε~ | buffalow|
-| iu~ | piu~Lâ | yellow |
+| Ã | dÃd | bull |
+| ũ | Hiũ | snow |
+| Ũ | dhŨr | fog |
+| ã | aũ | I |
+| ĩU | HĩUd | winter |
+| ũA | sũAr | monday |
+| ɛĨ | hɛĨ | beans |
+| ɛĨ | HɛĨ | onomatopoeia for slap |
+| æ̃ | mhæ̃̀ | buffalo|
+| iũ | piũLa | yellow |
 
 ## CONSONANT CHART
 
@@ -78,77 +77,76 @@
 | **Velar** | ng | - | - | - |
 | **Palatalo-alveolar** | ñ | - | sh | - |
 | **Retroflex** | N | - | - | - |
-| **Dental / Alveolar** | n | $n^h$ | s | $s^h$ |
-| **Bilabial** | m | $m^h$ | - | - |
-| **Glottal** | - | - | h | H |
+| **Dental / Alveolar** | n | nh | s | s(h) |
+| **Bilabial** | m | mh | - | - |
+| **Glottal** | - | - | h/H | - |
 
 ### 3. Approximants, Laterals, & Rhotics
 
 | Place of Articulation | Approximant | Plain Lateral | Aspirated Lateral | Plain Trill / Flap | Aspirated Flap |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Palatalo-alveolar** | y | - | - | - | - |
-| **Retroflex** | - | L | $L^h$ | R | $R^h$ |
-| **Dental / Alveolar** | - | l | $l^h$ | r | $r^h$ |
+| **Palatalo-alveolar** | y/yh | - | - | - | - |
+| **Retroflex** | - | L | Lh | R | Rh |
+| **Dental / Alveolar** | - | l | lh | r | rh |
 
-### unvoiced breathy palatal plosive: c(h) 
 ### 1. The Plosives & Affricates
 
 | Symbol | Examples | Meaning |
 | :--- | :--- | :--- |
-| k | kâm: | work |
+| k | kam: | work |
 | k(h) | k(h)ANi | story |
 | kh | khurk | itch |
-| g | gachUrâ | went |
+| g | gəchUra | went |
 | gh | ghA | injury |
-| c | caur | 4 |
-| c(h) | uc(h)εurâ | haughty |
+| c | cəur | 4 |
+| c(h) | uc(h)εura | haughty |
 | ch | chæL | beautiful |
-| j | jâng: | leg |
+| j | jang: | leg |
 | jh | jhuDDu | popcorn maker |
 | T | TArε | separate |
 | T(h) | ghəT(h)A | make it less | 
-| Th | Thokk | Hit |
+| Th | Thok: | Hit |
 | D | draD | throw |
-| Dh | DhErâ | lopsided |
-| t | tacUrâ | heated |
+| Dh | DhEra | lopsided |
+| t | təcUra | heated |
 | t(h) | t(h)iũa | thirtieth |
 | th | brEpth | Thursday |
-| d | drakkaL | cow feed |
-| dh | dhU~r | fog |
-| p | pakhlâ | stranger |
-| p(h) | p(h)iura | gring past form |
-| ph | phaphrU | wild buckwheat leaves |
-| b | blAR/blARi | cat(male/female) |
-| bh | bhU~Nâ | happen |
+| d | drakkəL | cow feed |
+| dh | dhŨr | fog |
+| p | pakhla | stranger |
+| p(h) | p(h)iura | grind past form |
+| ph | phaphru | wild buckwheat leaves |
+| b | bəlAR/blARi | cat(male/female) |
+| bh | bhUNa | happen |
 
 ### 2. The Nasals & Fricatives
 
 | Symbol | Examples | Meaning |
 | :--- | :--- | :--- |
 | ng | hing | horns |
-| ñ | baiñyâ | arms |
-| sh | phau~shu | vain |
-| N | Tao~Nâ | deaf |
+| ñ | bəiñya | arms |
+| sh | phaũshu | vain |
+| N | TəõNa | deaf |
 | n | næ̀r: | canal |
-| nh | nhærùrâ | turned dark |
+| nh | nhærUra | turned dark |
 | s | sOt | sweep |
-| sʰ | sʰaLaebâ | moisture in walls in monsoon (sIlan) |
-| m | muRk: | head |
-| mh | mhæ̀~ | buffalo |
-| h | hAR | month of âshAR |
-| H | HAR | garden next to a home |
+| s(h) | s(h)Ab | account/mathematics |
+| m | muRk | head |
+| mh | mhæ̃̀ | buffalo |
+| h | hAR | garden next to a home |
+| H | HAR | month of AshAR |
 
 ### 3. Approximants, Laterals, & Rhotics
 
 | Symbol | Examples | Meaning |
 | :--- | :--- | :--- |
-| y | biyArεnnâ | gusts of wind |
-| yh | í~yhæ | hindiː æse hi | 
+| y | biyArεnna | gusts of wind(biAr) |
+| yh | Ĩyhæ | hindiː æse hi | 
 | L | bLA/taRæLi | derogatory word for unmarried women/bullshit |
-| Lh | KÀLhi/kàLhâ ra mundh | panic/source of all problems | 
-| R | haRænd/chÀR | foul odor/close the door |
-| Rh | chÀRh | offer to deity |
-| l | lU~N | salt |
-| lh | lhâhhaN/lhuRUrâ | garlic/fallen |
+| Lh | KÀLhi/kàLha ra mundh | panic/source of all problems | 
+| R | haRænd/chÀR | foul odor/close the door |
+| Rh | chÀRh/luRhUra | offer to deity/tripped and fell |
+| l | lŨN | salt |
+| lh | lhahhəN | garlic |
 | r | drA | river |
-| rh | rhεurâ | left |
+| rh | rhεura | left |
