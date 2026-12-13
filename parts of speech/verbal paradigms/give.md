@@ -20,10 +20,10 @@
 
 | Tense / Aspect | Gender / Number | Active |  active caus. | passive | Passive Caus. |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Simple Past/participal opative** | M.Sg. | ditta | diau | dichu | - |
-| | F. | ditti | diAi | dichi | - |
+| **Simple Past/participal opative** | M.Sg. | ditta | diau | dichú | dichiu |
+| | F. | ditti | diAi | dichí | - |
 | | M.Pl. | dittæ | diAɛ | dichIæ | - |
-| **Present Perfect** | M.Sg. | ditUra | diəura | dichùra | - |
+| **Present Perfect** | M.Sg. | ditUra | diəura | dichùra | dichiura |
 | | F. | ditUri | diəuri | dichùri | - |
 | | M.Pl. | ditUræ | diəuræ | dichùræ | - |
 | **Imperfective Habitual** | M.Sg. | dinda | dianda | dichInda | dhiəinda |
