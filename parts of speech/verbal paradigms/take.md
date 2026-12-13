@@ -35,24 +35,4 @@
 | | F. | lælli | liəlli | lhɛilli | lhiəilli |
 | | M.Pl. | lællæ | liəllæ | lhɛillæ | lhiəillæ |
 
-* NOTE: general modal future is definite, polar question and prediction(maybe) if its spoken with rising intonation it is a question "will ... eat?", it can't take any question word at end like kɛ?.
-
-khanda ha
-khanda thu
-khana lagura
-khaneo ha
-khAi leu 
-khAi rakkhu
-khana renda
-khANa canda
-khAi lella 
-
-khaːɳèra dhiaːn dɛː focus towards eating
-khandɛ-khandɛ dhæːɽi muki gaːɳiː the entire day will get over while youre eating
-roTTi khauriæ jANː think of the food as almost eaten
-kich khanda-dhanda naiæ tu? dont you eat anythign 
-roTTi khAn asæ may be eat foodǃ
-phulkæ khaiæ? 
-tu khau brAggæ 
-tera nak khau blARæ 
-tusæ khæ brAggæ aj
+* NOTE: general modal future is definite, polar question and prediction(maybe) if its spoken with rising intonation it is a question 

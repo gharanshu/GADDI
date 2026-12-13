@@ -13,6 +13,10 @@
 | bhan: | break | bhan-kunALi mat kara | don't create a mess |  |
 | bεh | sit | chakLæ puri bεh | sit on the mat |  |
 | cæR | happy | cæRI go | he became happy |  |
+| cuR | drip | chuRna lagūra | it is dripping |
+| cok: | dip | pANia chok: | dip in water | 
+| cOR | peel | kæ lau chORna | what are you peeling |
+| chəlà | rinse with water | bhÃdæ chəlà | wash utensils lightly |
 | chAL | jump | chAL mAr | jump |  |
 | chAp | bite/chew | roTTi dAi chAp | chew your food carefully/properly |  |
 | chARh | close | bhit chARh | close the door |  |
@@ -23,14 +27,17 @@
 | dhraR | maul | kuttaræ dhraRi khau | the dog mauled (it) |  |
 | dæ | give | o dæ | give that |  |
 | ghuL | melt | ghuLi go? | did it melt |  |
-| gà | sing | ghIt gà: | sing a song |  |
-| gâ/gacchâ | go | ott gâ | go there |  |
-| hanD: | walk | bhirtimae hanD | walk toward the inner edge of the road |  |
+| ghri | grate | gajəra ghri pa | start grating the carrots |
+| ghrih | scrape | jANu ghrihi gæ | i chaffed/scraped (my) knees |
+| ghərí | set/decrease | dhup ghərí gɛi | the sunlight has receded |
+| ga | sing | ghIt ga: | sing a song |  |
+| ga/gaccha | go | ott ga | go there |  |
+| hə̀nD: | walk | bhirtimae hanD | walk toward the inner edge of the road |  |
 | hEr | see | era hEr | see here this side |  |
 | hing: | smell/sniff | e hing haRi ta nIæ gachUrâ | sniff this has it gone bad |  |
 | huN | listen | mEri gal huN | listen to me |  |
-| hâ/bhu | to be | au~ iRi hâ/mu ett bhUNâ | i am here, i will be here(pointing at a new place) |  |
-| has | laugh | has mat | don't laught |  |
+| ha/bhu | to be | au~ iRi hâ/mu ett bhUNâ | i am here, i will be here(pointing at a new place) |  |
+| həs | laugh | has mat | don't laught |  |
 | hæd | call | tesio hæddi laiA | go you all and call him here |  |
 | jam: | grow/birth | jammu? | did anythign grow |  |
 | kaDh | made to exit | bAr kaDh esio | move him outside |  |
@@ -39,7 +46,7 @@
 | kaT: | cut | churisIæ kaT | cut with knife |  |
 | khaRí | stand | uRi khaRí gâ | stand up there |  |
 | khij | tired | khijí gacchindâ |  get tired from  work |  |
-| khà | eat | roTTi khà | eat food |  |
+| kha | eat | roTTi khà | eat food |  |
 | khεD | play | esEri sougi khεDDâ | play with him |  |
 | luRh | fall/stumble | luRhi go | he fell |  |
 | læ | take | e læ | take this |  |
@@ -47,11 +54,11 @@
 | nhah | run | khiT dæ, nhah | race, run |  |
 | nhai | bath | mu nâ nhaINâ | i won't take a bath |  |
 | os: | climb down | inmae os | climb down from here |  |
-| pakâ | cook | roTTi pakæ | cook food |  |
-| phaRâ | throw | ora phaRâ | who cares move it aside |  |
+| pəkæ | cook | roTTi pakæ | cook food |  |
+| phəRa | throw | ora phaRâ | who cares move it aside |  |
 | pIR | pain/wrig | pIRUrha/oDDhaNao pIR | its painful/wrig out the clothes |  |
 | præc: | squeeze | nimmu præc | squeeze the lemons |  |
-| pà | wear | oDDhaN pA | wear your(formal/plural) clothes |  |
+| pa | wear | oDDhaN pA | wear your(formal/plural) clothes |  |
 | pi | drink | pANi pi | drink water |  |
 | pí | grind | pitta p(h)iaI lei | go get the flour grounded |  |
 | ro | cry | rUNâ kaoâ lagUrâ | why is he crying |  |
