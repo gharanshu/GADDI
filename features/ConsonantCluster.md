@@ -7,31 +7,34 @@
 | gaddi | english | 
 | :--- | :--- |
 | krahhaN | frequent urination (due to cold) |
-| bak-kri | goat |
+| bəkkri | goat |
 | hakkhri | eyes | 
 | makkhri | flies |
-| pakkhru | birds |
-| grA | morsel |
-| gra~nDA | knot |
-| grae | cosmic influence |
-| grA~ | village |
-| graeN | eclipse |
-| graebbI | raspy |
-| grIthA | humble |
-| gringaR | non verbal |
-| grotu | surround |
-| phagRa | phalguna/fegura|
-| ghroSI | swallow (loudly) |
-| ghraaT | water flour mill |
-| ghriyu | peeler |
-| ghruN | hangnail | 
+| pəkkhru | birds |
+| grá | morsel |
+| grãnDA | knot |
+| grɛ | cosmic influence |
+| grÃ | village |
+| grɛ́N | eclipse |
+| grɛbbi | raspy |
+| grItha | humble |
+| gringəR | non verbal |
+| grOt | surround |
+| ghrOR | scratch |
+| grOR | spider |
+| phAgRa | phalguna/fegura|
+| ghroS | shove |
+| ghrAT | water flour mill |
+| ghriu | peeler |
+| ghruN | hangnail |
+| ghurn | disgust | 
 
 ### 2. palatal + liquid
 
 | gaddi | english |
 | :--- | :--- |
-| crik: | onomatopeia for squirting sound |
-| bhacrARu | chigger |
+| crik | onomatopoeia for squirting sound |
+| bhəcrARu | chigger |
 | mucRA/mucRi | lip tied person |
 | crhiu~ | pipsqueak |
 | bajri | gravel |
@@ -41,56 +44,56 @@
 
 | gaddi | english |
 |:--- | :--- | 
-| trae~nHUL | trident |
-| trangRi | bridge |
-| trAk | fermenting |
-| trAnDA | torrential rain |
-| trikkaRi | lower back |
-| tranDA_ | very sour |
-| trakkaeTA | ferment |
+| trɛ̃nhUL | trident |
+| trə̃ngRi | bridge |
+| t(ə)rAk | fermenting |
+| trAnDa | torrential rain |
+| trik(ə)Ri | lower back |
+| trənDá | very sour |
+| trakkɛTTa | ferment |
 | trap: | cross |
 | traT: | onomaetopic sound when someone falls |
 | truT: | break |
-| trai | three |
-| trU~NU | steel pot |
-| trhiyu | barbet |
-| trih | thirst |
-| trhaemORi | honeybee |
-| mAtrae | step mother |
-| tRaeLi | bullshit |
-| dhiotru/dhiotri | maternal grandson/grand daughter |
-| kutri | dog(female) |
-| jAtrA | festival |
-| jatru | put to work |
+| trAi | three |
+| t(ə)rŨNU | steel pot |
+| trhiu | barbet |
+| trih: | thirst |
+| trhaem(h)ORi | honeybee |
+| mAtrɛ̄ | step mother |
+| təRɛ̄Li | bullshit |
+| dhiotəru/dhiotri | maternal grandson/grand daughter |
+| kuttri | dog(female) |
+| jAttra | festival |
+| jəttru | put to work |
 | potru/potri | paternal grandson/grandaughter |
-| bAthri | homemade(clothes) |
+| bAthra | homemade(clothes) |
 | sutthri | clean |
 | drA | river |
-| dragLA | balcony |
-| drub: | Bermuda grass |
+| dragəLA | balcony |
+| drubh: | Bermuda grass |
 | drAT | sickle |
-| drOLA | honeybee | 
+| dròLA | honeybee | 
 | druk | simmer/pulsating |
-| drubbaR | dust/trash |
-| drabbaR | meadow |
-| drad: | action of throwing(informal like judo throw ) |
-| andrU~ | towards inside |
+| drubbəR | dust/trash |
+| drabbəR | meadow |
+| drəD: | action of throwing(informal like judo throw ) |
+| andrṹ | towards inside |
 | bhAdru | month of bhAdrapad |
-| ja~ndrA | lock |
-| hadrauNA | pleasant |
-| khalidrA | sap bleed/resin bleed |
-| draLd: | shambles/baggage |
-| dhrae | mound/heap |
-| dhrun dhrun | onomaetopic sounds of string instrument in musAdA singing style|
+| jə̃ndra | lock |
+| hadrauNa | pleasant |
+| khəLidra | sap bleed/resin bleed |
+| drald: | shambles/baggage |
+| dhrǽ | mound/heap |
+| dhrun-dhrun | onomaetopoeic sounds of string instrument in musAdA singing style|
 
 ### 4. retroflex + liquid
 
 | gaddi | english |
 | :--- | :--- |
 | paTri | stool |
-| TeTru | top of head (infantized) |
-| DrauNA | scary |
-| Dhrae~ | onomaetopic sound of flatulence |
+| TɛTru | top of head (infantized) |
+| DrəoNa | scary |
+| Dhrǣ̃ | onomaetopic sound of flatulence |
 
 
 ### 5. labials + liquid
@@ -98,22 +101,22 @@
 | gaddi | english |
 | :--- | :--- |
 | prAt | vessel to knead dough |
-| prO~NA | guest |
-| pregRA | light |
-| praeR | towards open side of a path |
-| prec: | squeeze |
+| prəoNa | guest |
+| pregRa | light |
+| paræR | towards open side of a path |
+| prɛcc | squeeze |
 | prEt | ghosts |
-| prOth | preist |
-| proLu | small broom to clean hearth (chuL:)|
+| próth | preist |
+| prəoLu | small broom to clean hearth (chuL:)|
 | tipRa | horoscope chart |
-| phLae | snail |
+| phLǽ | snail |
 | phaphru | wild buckwheat |
-| brakkh | waist |
-| babru | fried ferment wheat bread |
+| brakh | waist |
+| bəb(ə)ru | fried ferment wheat bread |
 | blAR | cat |
 | duphrANi  | pregnant |
-| chiphLA | slippery |
-| bhruA~ | eyebrows |
+| ciphLA | slippery |
+| bhruÃ | eyebrows |
 | bhrukkh | hunger |
 | bhrin bhrin | onomatopeia for buzz-buzz |
 | bhrotu | bundle |

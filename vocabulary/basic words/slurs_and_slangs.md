@@ -11,7 +11,10 @@
 | chalèDâ | horror entity similar to a skin walker |
 | cæ~gaR | obese, horizontally extended |
 | DaIn(alveolar n) | witch |
+| DhɛDla | pot bellied man |
 | DAgi | occult practitioner |
+| DhəDD | good riddance/tumble down a hill |
+| khott | good riddance/out of sight |
 | ghiRmicâ | obses, round |
 | ghoggaR | ghost |
 | halA, halâ, jhu, mat | interjection: don't |

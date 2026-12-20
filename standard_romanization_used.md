@@ -21,9 +21,9 @@
 | I | hIt | cold | i: |
 | U | hUra | strong | u: |
 | E | HEr | see | e: |
-| O | HOr | more | ɔ: |
+| O | HOr | more | o: |
 
-## Diphthongs
+## Diphthongs and glides
 |Symbol | Examples | Meaning |
 | :--- | :--- | :--- |
 | əe | əe | come |
@@ -32,17 +32,17 @@
 | oi | balToi | a big brass vessel to make dhAm in |
 | OI | chOI | wood gathering ceremony before marriage |
 | əu | həura | father-in-law |
-| əo | pəo | pausha |
+| əo | pə̀o | pausha |
 | ὲi | hὲil | Porcupine |
-| iu | hiu | did it snow? |
+| iu | hiú | did it snow? |
 | uA | guAR | cowshed |
 | ui | bhui | happen |
 | uĩ | bhuĩA | down |
 | εi | bhεi | married |
 | εo | sεo | apple |
-| əua | pəua | alcohol |
-| Aia | pAia | 1/4th | 
-| εoao | sεoao | to the apple |
+| əua | pəu(w)a | alcohol |
+| Aia | pAi(y)a | 1/4th | 
+| εoao | sεo(w)ao | to the apple |
 
 ## Nasals
 |Symbol | Examples | Meaning |
