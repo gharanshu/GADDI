@@ -3,7 +3,7 @@ kuNː kaun
 someoneː kuNkhi
 kich ː kuch 
 somethignː kĨnkhæ
-kùNhi, kəssi, kəssiɛ kisi ne
+kùNhi, kəssi, kəssiɛ kisi neV
 kuNhIɛ, kasʰIɛ kisi ne bhi 
 kuNi, ká, kəs ː kis ne
 kəs thau ká thau ː kis se(ablative)

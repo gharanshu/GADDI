@@ -1,51 +1,59 @@
-# Gaddi Minimal or Near-Minimal Pairs
+# Sal-Valley Gaddi Minimal & Near-Minimal Pairs
 
-| Pair | Gaddi | English |
-| :--- | :--- | :--- |
-| **1** | hAR | garden |
-| | HAR | ashāDh |
-| **2** | pAr | across |
-| | pÀr | comb |
-| **3** | bAr | day |
-| | bÀr | outside |
-| **4** | hing | horns |
-| | hìng | sniff |
-| **5** | ghA | injury |
-| | ghà | grass |
-| **6** | sənjh | evening |
-| | sənj: | prasAd/offering(to deity) |
-| **7** | Hɛlki | little (feminine) |
-| | HɛLkí | rabid |
-| **8** | næ̀ra~ | in canal |
-| | nhÆra | darkness |
-| **9** | baN: | forest |
-| | bəN | make |
-| | bənh | tie |
-| | ban | oak |
-| | bhan | break(to break) | 
-| **10** | mεi~æ | solely by me |
-| | mhεi~ae | by the buffalo |
-| **11** | dəssa | tell me |
-| | dəs(h)a | show me |
-| **12** | həR | rotten |
-| | HəR | swept away (by a river) |
-| **13** | har | every/each | 
-| | hàr | yes |
-| **14** | bhεR | sheep |
-| | bhὲR | fence |
-| **15** | suiNa | (to animal) the process of giving birth |
-| | s(h)uiNa | ability to sleep |
-| **16** | hikkəR | peel |
-| | HikkəR | chest |
-| **17** | hI | snow(verb imperative) |
-| | HI | yesterday |
-| **18**  | hUra | strong |
-| | HUra | impactful smack |
-| **19** | hukka | dry | 
-| | Hukka | gags |
-| **20** | piura | drank | 
-| | p(h)iura | ground |
-| **21** | kANi | blind in one eye (fem) |
-| | khANi | future fem to eat |
-| | k(h)ANi | story |
+## Two-Way Pairs
 
+| Word 1 | Meaning 1 | Word 2 | Meaning 2 |
+| :--- | :--- | :--- | :--- |
+| `hAR` | garden | `HAR` | Ashadh (month) |
+| `həR` | rotten | `HəR` | swept away (by a river) |
+| `hikkəR` | peel / bark | `HikkəR` | chest |
+| `hI` | snow (verb imp. / noun) | `HI` | yesterday |
+| `hIa` | snow! (polite imp.) | `HIa` | heart |
+| `hiũ` | should I snow? (1sg opt.) | `Hiũ` | snow (noun) |
+| `hUra` | strong | `HUra` | impactful smack |
+| `hukka` | dry | `Hukka` | gags |
+| `Hɛlki` | little (feminine) | `HɛLkí` | rabid |
+| `pAr` | across | `pÁr` | comb |
+| `bAr` | day | `bÁr` | outside |
+| `ghA` | injury | `ghá` | grass / fodder |
+| `ga` | go! (informal imp.) | `gA` | cow |
+| `la` | put on / attach | `lá` | take advantage (*fāydā uṭhānā*) |
+| `ki` | or / whether | `kí` | how? (discourse marker) |
+| `Har` | every / each | `Hàr` | yes |
+| `jhunD` | veil | `jhùnD` | burned log / torch |
+| `hing` | horns | `hìngh` | sniff |
+| `sə̀njh` | evening | `sənj:` | prasād / offering (to deity) |
+| `nɛ́rã` | in canal | `nhɛ̄ra` | darkness |
+| `mεĩæ` | solely by me | `mhεĩæ` | by the buffalo |
+| `dəssa` | tell me | `dəs(h)a` | show me |
+| `suINa` | (to animal) process of giving birth | `s(h)ùiNa` | ability to sleep |
+| `piUra` | drank | `p(h)iUra` | ground |
+| `dah` | 100 | `dá` | affection |
+| `pi` | drink | `pí` | ground |
+| `bɛh` | drank | `bɛ́` | marriage |
+| `mu` | i | `mú` | face |
+---
+
+## Three-Way & Multi-Way Sets
+
+| Word 1 | Meaning 1 | Word 2 | Meaning 2 | Word 3 | Meaning 3 | Word 4 | Meaning 4 | Word 5 | Meaning 5 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `bí` | 20 | `bI` | seed | `bih` | poison | | | | |
+| `ma` | in | `má` | black urad | `mā` | mother |
+| `bhεR` | sheep | `bhὲR` | fence | `bhæR` | enmity(duśmani) |
+| `ká` | who-ERG (*kisne*) | `kA` | crow | `kah` | tighten | | | | |
+| `kANi` | blind in one eye (fem.) | `khANi` | future fem. to eat | `k(h)ANi` | story | | | | |
+| `baN:` | forest | `bəN` | make | `bə̀nh` | tie | `ban:` | oak | `bhan` | to break |
+
+---
+
+## Standalone Words
+
+| Word | Meaning | Word | Meaning |
+| :--- | :--- | :--- | :--- |
+| `tÍ` | 30 | `trih` | thirst | 
+| `prIh` | wring / squeeze (*nichoṛ*) | `mÁ` | in |
+| `nah` | nails (finger/toe) | `dÚ` | milk |
+| `nhah` | run / flee | `tÚ` | husk / chaffs |
+| `nhuh` | daughter-in-law | `bàDh` | chop |
+| `nhAn` | may y'all bathe (them) | `bình` | pierce |
