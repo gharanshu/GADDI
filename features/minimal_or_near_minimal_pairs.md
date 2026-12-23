@@ -32,6 +32,7 @@
 | `pi` | drink | `pí` | ground |
 | `bɛh` | drank | `bɛ́` | marriage |
 | `mu` | i | `mú` | face |
+| `bəTTa*` | stone(to grind) | `bə*TTa` | please knead | 
 ---
 
 ## Three-Way & Multi-Way Sets
@@ -42,6 +43,7 @@
 | `ma` | in | `má` | black urad | `mā` | mother |
 | `bhεR` | sheep | `bhὲR` | fence | `bhæR` | enmity(duśmani) |
 | `ká` | who-ERG (*kisne*) | `kA` | crow | `kah` | tighten | | | | |
+| `ghá` | grass | `ghA` | injury | `ghah` | rub/scrape/wear down | | | | |
 | `kANi` | blind in one eye (fem.) | `khANi` | future fem. to eat | `k(h)ANi` | story | | | | |
 | `baN:` | forest | `bəN` | make | `bə̀nh` | tie | `ban:` | oak | `bhan` | to break |
 
