@@ -40,6 +40,7 @@
 | Word 1 | Meaning 1 | Word 2 | Meaning 2 | Word 3 | Meaning 3 | Word 4 | Meaning 4 | Word 5 | Meaning 5 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `bí` | 20 | `bI` | seed | `bih` | poison | | | | |
+| `naʔ` | no | `nÁ` | no | `nÃ` | name | | | | |
 | `ma` | in | `má` | black urad | `mā` | mother |
 | `bhεR` | sheep | `bhὲR` | fence | `bhæR` | enmity(duśmani) |
 | `ká` | who-ERG (*kisne*) | `kA` | crow | `kah` | tighten | | | | |
