@@ -5,6 +5,7 @@
 | Word 1 | Meaning 1 | Word 2 | Meaning 2 |
 | :--- | :--- | :--- | :--- |
 | `hAR` | garden | `HAR` | Ashadh (month) |
+| `jhə̀Ri` | rain | `jhəRi` | to shed/fall | 
 | `həR` | rotten | `HəR` | swept away (by a river) |
 | `hikkəR` | peel / bark | `HikkəR` | chest |
 | `hI` | snow (verb imp. / noun) | `HI` | yesterday |

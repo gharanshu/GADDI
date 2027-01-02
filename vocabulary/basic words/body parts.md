@@ -2,7 +2,7 @@
 
 | WORD | MEANING |
 | :--- | :--- |
-| hAkkhar(hAkhri) | Eye(s) |
+| hAkkhar(hAkhri), TIr | Eye(s) |
 | ghiccaR | eye rheum |
 | kan: | ear(s) |
 | nak: | nose |

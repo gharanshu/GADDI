@@ -20,3 +20,4 @@
 | drA | river |
 | khaDD | stream | 
 | cikkaR | mud |
+| rukh/buTə/bUTa | tree |
