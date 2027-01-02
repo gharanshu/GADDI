@@ -1,0 +1,17 @@
+## Gaddi Postpositions & Case Clitics
+
+| Postposition & Allomorphs | Semantic Role | Gaddi Example | English Translation | Morphological & Dialect Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **thaũ** (`-Təũ`, `-haõ`) | Ablative (origin / source) | 1. *e kəTəũ chUra?*<br>2. *hællɛ na pujju so ghara thaũ* | 1. Where has this come from?<br>2. Has he not yet reached here from his home? | Free postposition; reduces to `-Təũ` after *kə-*. |
+| **thaũ** (`-haõ`) | Abilitative (capability / agent) | 1. *es thaũ nəbhUNa*<br>2. *mUhàõ na bùnda / bhunda* | 1. He won't be able to do it.<br>2. It is not doable by me. | `-haõ` is a bound Dharmshala dialectal form triggering low tone. |
+| **hOri** (`-rhOri`, `-V́ri`) | Ablative (origin / source) | 1. *tu kərhOri A?*<br>2. *e gharóri A?*<br>3. *so bəgRi hOri A* | 1. Where did you come from?<br>2. Did he come from the house?<br>3. That person came from the fields. | Initial *h-* drops post-consonantally, leaving high tone (`ghar + hOri` → *gharóri*). |
+| **hOri** | Abilitative (rare / perspective) | *apu hOri jɛ bhũnda so kərn-A lərua* | We are doing everything possible from our side. | Rarely extends to capability; mostly marks standpoint/source. |
+| **mitɛ / mətɛ** (`-mae`) | Locative (proximity / "around") | *inmitɛ / inmətɛ / inmae nɛiæ* | It is not around here. | Unlike *mitɛ/mətɛ*, `-mae` is bound and most frequent. |
+| **mitɛ / mətɛ** (`-mae`) | Possessive ("in possession of") | *esmətɛ / esmitɛ / esmae nɛiæ* | It is not around him / in his possession. | Bound `-mae` is the standard form for alienable possession. |
+| **sittɛ** (`-sIæ`, `kənæ`) | Comitative / Instrumental ("with") | 1. *munju sittɛ / mũsIæ (mErɛ kənæ) nIæ kəNhenda*<br>2. *churi sittɛ / -sIæ kaTə*<br>3. *apnɛ həttha sittɛ / -sIæ kam kumA* | 1. (He) is not talking with me.<br>2. Cut it with the knife.<br>3. Do work with your hands. | `-sIæ` is a bound clitic; *kənæ* is a Kangri-Gaddi contact variant. |
+| **sougi / seitɛ** | Comitative (accompaniment) | 1. *ghara sougi-n rəkhūrɛ*<br>2. *sɛitæ / sougi-ɛ chəli A*<br>3. *sougi / sɛitɛ lei ga esio* | 1. They are kept with the house.<br>2. He tagged along.<br>3. Take him along with you. | *sougi* derives from *saOg* ("company"); takes emphatic/agreement suffixes (`-n`, `-ɛ`). |
+| **səNɛ** | Associative ("along with / inclusive") | 1. *es səNɛ chəur bhuci gæ*<br>2. *səNɛ babba, səNɛ puttara hakhri ləoæ chəli gəccha mEri* | 1. Along with this, the total is four.<br>2. Both dad and son, get out of my sight. | Free postposition; can precede nouns correlatively (*səNɛ X, səNɛ Y*). |
+| **-V̀ra** (`passɛ`, `kənari`) | Allative / Directional ("towards") | 1. *ghəràra / ghəra passɛ gəccha*<br>2. *munjùra aiya / meri kənari aiya*<br>3. *kulìra gəchha* | 1. Go towards the home.<br>2. Come towards me.<br>3. Go towards the girl. | Bound low-tone suffix (`-V̀ra`); *passɛ* and *kənari* are Kangri-Gaddi variants. |
+| **sɛ́** | Similative (invariant "like") | *es-sɛ́ koi nəiɛ* | No one is like this person. | Invariant high-tone postposition; does not inflect for gender/number. |
+| **-V̀Na** (`-V̀Ni`, `-V̀Nɛ`) | Similative / Diminutive ("like a...") | *hælkàNa / hælkìNi / hælkɛ̀Nɛ* | Like a small one (m. / f. / pl.) | Bound low-tone adjectival suffix inflecting for gender and number. |
+| **jinna / jìnha** (`-i`, `-ɛ`) | Similative / Correlative ("like / as") | *e jinna nikkána tinna kOi nIæ* | Like he is a kid, no one else is. | Inflects for gender/number (m./f./pl.); pairs correlatively with *tinna*. |
